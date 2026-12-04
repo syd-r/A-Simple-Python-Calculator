@@ -31,7 +31,7 @@ class Calculator:
             if b == None:
                 b = self.memory
 
-            self.memory = float(a) + float(b)
+            self.memory = float(a) - float(b)
             return self.memory
         except:
             return 'Invalid input'
